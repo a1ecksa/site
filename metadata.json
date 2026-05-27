@@ -1,0 +1,6 @@
+{
+  "name": "JavaStudyPortal",
+  "description": "Интерактивный учебный портал для комплексной подготовки к государственным экзаменам Java Core и OCA с симулятором компиляции, практическими задачами и адаптивным ИИ-тьютором.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
